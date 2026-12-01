@@ -1,0 +1,17 @@
+numpy<2
+scipy
+librosa
+huggingface-hub>=0.28.1
+munch
+einops
+transformers==4.46.3
+soundfile
+sounddevice
+pyyaml
+hydra-core
+python-dotenv
+accelerate
+descript-audiotools
+PySide6
+pywin32
+keyboard

@@ -1,0 +1,17 @@
+# environments and downloads (re-created by setup.ps1)
+.venv/
+engine/
+models/
+downloads/
+__pycache__/
+*.pyc
+
+# personal settings, logs and your own voice clips
+data/
+voices/*.wav
+voices/voices.json
+voices/extra_librivox/
+
+# recordings
+*.mp4
+*.mkv
